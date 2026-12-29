@@ -15,7 +15,7 @@ Edgar René Ramos Acosta
 
 ## Run the labs
 
-- **Active-HDL:** follow the [verified GUI workflow](Active_HDL_Workflow.md), using one workspace per lab.
+- **Active-HDL:** follow the [verified GUI workflow](Active_HDL_Workflow.md), using **one shared workspace and design for all 16 labs**, with independent source files and testbench tops. Create the workspace once; finish the current simulation before changing the top, and save a separate waveform, database, and transcript for each lab. The archive supplies source and evidence, not a preconfigured `.aws` workspace.
 - **Icarus Verilog:** install Icarus and Python 3, extract the archive, then run `python scripts/run_labs.py` from its root.
 - **Questa:** choose the lab folder, then run `do questa.do` in the simulator transcript. These macros are provided but were not executed in the latest validation.
 - **Quartus:** synthesize the RTL top only, not its testbench; use a verified FPGA part and board constraints.
