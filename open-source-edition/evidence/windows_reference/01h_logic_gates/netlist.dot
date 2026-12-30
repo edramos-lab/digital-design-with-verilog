@@ -1,0 +1,123 @@
+digraph "gate_and" {
+label="gate_and";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="y", color="black", fontcolor="black"];
+c7 [ shape=record, label="{{<p4> A|<p5> B}|$0\n$_AND_|{<p6> Y}}",  ];
+n1:e -> c7:p4:w [color="black", fontcolor="black", label=""];
+n2:e -> c7:p5:w [color="black", fontcolor="black", label=""];
+c7:p6:e -> n3:w [color="black", fontcolor="black", label=""];
+}
+digraph "gate_nand" {
+label="gate_nand";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="y", color="black", fontcolor="black"];
+c7 [ shape=record, label="{{<p4> A|<p5> B}|$0\n$_NAND_|{<p6> Y}}",  ];
+n1:e -> c7:p4:w [color="black", fontcolor="black", label=""];
+n2:e -> c7:p5:w [color="black", fontcolor="black", label=""];
+c7:p6:e -> n3:w [color="black", fontcolor="black", label=""];
+}
+digraph "gate_nor" {
+label="gate_nor";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="y", color="black", fontcolor="black"];
+c7 [ shape=record, label="{{<p4> A|<p5> B}|$0\n$_NOR_|{<p6> Y}}",  ];
+n1:e -> c7:p4:w [color="black", fontcolor="black", label=""];
+n2:e -> c7:p5:w [color="black", fontcolor="black", label=""];
+c7:p6:e -> n3:w [color="black", fontcolor="black", label=""];
+}
+digraph "gate_not" {
+label="gate_not";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="y", color="black", fontcolor="black"];
+c5 [ shape=record, label="{{<p3> A}|$0\n$_NOT_|{<p4> Y}}",  ];
+n1:e -> c5:p3:w [color="black", fontcolor="black", label=""];
+c5:p4:e -> n2:w [color="black", fontcolor="black", label=""];
+}
+digraph "gate_or" {
+label="gate_or";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="y", color="black", fontcolor="black"];
+c7 [ shape=record, label="{{<p4> A|<p5> B}|$0\n$_OR_|{<p6> Y}}",  ];
+n1:e -> c7:p4:w [color="black", fontcolor="black", label=""];
+n2:e -> c7:p5:w [color="black", fontcolor="black", label=""];
+c7:p6:e -> n3:w [color="black", fontcolor="black", label=""];
+}
+digraph "gate_xnor" {
+label="gate_xnor";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="y", color="black", fontcolor="black"];
+c7 [ shape=record, label="{{<p4> A|<p5> B}|$0\n$_XNOR_|{<p6> Y}}",  ];
+n1:e -> c7:p4:w [color="black", fontcolor="black", label=""];
+n2:e -> c7:p5:w [color="black", fontcolor="black", label=""];
+c7:p6:e -> n3:w [color="black", fontcolor="black", label=""];
+}
+digraph "gate_xor" {
+label="gate_xor";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="y", color="black", fontcolor="black"];
+c7 [ shape=record, label="{{<p4> A|<p5> B}|$0\n$_XOR_|{<p6> Y}}",  ];
+n1:e -> c7:p4:w [color="black", fontcolor="black", label=""];
+n2:e -> c7:p5:w [color="black", fontcolor="black", label=""];
+c7:p6:e -> n3:w [color="black", fontcolor="black", label=""];
+}
+digraph "logic_gates" {
+label="logic_gates";
+rankdir="LR";
+remincross=true;
+n1 [ shape=octagon, label="a", color="black", fontcolor="black"];
+n2 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n3 [ shape=octagon, label="y_and", color="black", fontcolor="black"];
+n4 [ shape=octagon, label="y_nand", color="black", fontcolor="black"];
+n5 [ shape=octagon, label="y_nor", color="black", fontcolor="black"];
+n6 [ shape=octagon, label="y_not", color="black", fontcolor="black"];
+n7 [ shape=octagon, label="y_or", color="black", fontcolor="black"];
+n8 [ shape=octagon, label="y_xnor", color="black", fontcolor="black"];
+n9 [ shape=octagon, label="y_xor", color="black", fontcolor="black"];
+c11 [ shape=record, label="{{<p1> a|<p2> b}|g0\ngate_and|{<p10> y}}",  ];
+c12 [ shape=record, label="{{<p1> a|<p2> b}|g1\ngate_or|{<p10> y}}",  ];
+c13 [ shape=record, label="{{<p1> a}|g2\ngate_not|{<p10> y}}",  ];
+c14 [ shape=record, label="{{<p1> a|<p2> b}|g3\ngate_nand|{<p10> y}}",  ];
+c15 [ shape=record, label="{{<p1> a|<p2> b}|g4\ngate_nor|{<p10> y}}",  ];
+c16 [ shape=record, label="{{<p1> a|<p2> b}|g5\ngate_xor|{<p10> y}}",  ];
+c17 [ shape=record, label="{{<p1> a|<p2> b}|g6\ngate_xnor|{<p10> y}}",  ];
+n1:e -> c11:p1:w [color="black", fontcolor="black", label=""];
+n1:e -> c12:p1:w [color="black", fontcolor="black", label=""];
+n1:e -> c13:p1:w [color="black", fontcolor="black", label=""];
+n1:e -> c14:p1:w [color="black", fontcolor="black", label=""];
+n1:e -> c15:p1:w [color="black", fontcolor="black", label=""];
+n1:e -> c16:p1:w [color="black", fontcolor="black", label=""];
+n1:e -> c17:p1:w [color="black", fontcolor="black", label=""];
+n2:e -> c11:p2:w [color="black", fontcolor="black", label=""];
+n2:e -> c12:p2:w [color="black", fontcolor="black", label=""];
+n2:e -> c14:p2:w [color="black", fontcolor="black", label=""];
+n2:e -> c15:p2:w [color="black", fontcolor="black", label=""];
+n2:e -> c16:p2:w [color="black", fontcolor="black", label=""];
+n2:e -> c17:p2:w [color="black", fontcolor="black", label=""];
+c11:p10:e -> n3:w [color="black", fontcolor="black", label=""];
+c14:p10:e -> n4:w [color="black", fontcolor="black", label=""];
+c15:p10:e -> n5:w [color="black", fontcolor="black", label=""];
+c13:p10:e -> n6:w [color="black", fontcolor="black", label=""];
+c12:p10:e -> n7:w [color="black", fontcolor="black", label=""];
+c17:p10:e -> n8:w [color="black", fontcolor="black", label=""];
+c16:p10:e -> n9:w [color="black", fontcolor="black", label=""];
+}

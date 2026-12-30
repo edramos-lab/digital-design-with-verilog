@@ -1,0 +1,3 @@
+VCD info: dumpfile wave.vcd opened for output.
+PASS tb_accumulator4 checks=777
+tb_accumulator4.v:55: $finish called at 7770000 (1ps)

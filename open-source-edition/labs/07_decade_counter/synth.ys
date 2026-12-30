@@ -1,0 +1,7 @@
+read_verilog decade_counter.v
+hierarchy -check -top decade_counter
+synth -top decade_counter
+check -assert
+stat
+write_json netlist.json
+show -format dot -prefix netlist

@@ -1,0 +1,4 @@
+Icarus Verilog version 14.0 (devel) (s20260301-1858-g4a7b09090-dirty)
+Yosys 0.72+148 (git sha1 ad144c706, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+OSS CAD Suite 20261229
+GTKWave 4.0.0-prealpha verified separately with half-adder waveform

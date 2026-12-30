@@ -1,0 +1,3 @@
+VCD info: dumpfile wave.vcd opened for output.
+PASS tb_dff_enable checks=7
+tb_dff_enable.v:38: $finish called at 70000 (1ps)

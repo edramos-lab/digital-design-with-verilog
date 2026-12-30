@@ -1,0 +1,7 @@
+read_verilog counter4.v
+hierarchy -check -top counter4
+synth -top counter4
+check -assert
+stat
+write_json netlist.json
+show -format dot -prefix netlist

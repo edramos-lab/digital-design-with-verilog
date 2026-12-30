@@ -1,0 +1,7 @@
+read_verilog half_adder.v full_adder.v add_sub_n.v
+hierarchy -check -top add_sub_n
+synth -top add_sub_n
+check -assert
+stat
+write_json netlist.json
+show -format dot -prefix netlist

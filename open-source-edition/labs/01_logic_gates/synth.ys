@@ -1,0 +1,7 @@
+read_verilog gate_and.v gate_or.v gate_not.v gate_nand.v gate_nor.v gate_xor.v gate_xnor.v logic_gates.v
+hierarchy -check -top logic_gates
+synth -top logic_gates
+check -assert
+stat
+write_json netlist.json
+show -format dot -prefix netlist

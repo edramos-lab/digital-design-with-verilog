@@ -1,0 +1,1614 @@
+
+-- Running command `read_verilog gate_and.v gate_or.v gate_not.v gate_nand.v gate_nor.v gate_xor.v gate_xnor.v logic_gates.v; hierarchy -check -top logic_gates; synth -top logic_gates; check -assert; stat; write_json netlist.json; show -format dot -prefix netlist' --
+
+1. Executing Verilog-2005 frontend: gate_and.v
+Parsing Verilog input from `gate_and.v' to AST representation.
+Generating RTLIL representation for module `\gate_and'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: gate_or.v
+Parsing Verilog input from `gate_or.v' to AST representation.
+Generating RTLIL representation for module `\gate_or'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: gate_not.v
+Parsing Verilog input from `gate_not.v' to AST representation.
+Generating RTLIL representation for module `\gate_not'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: gate_nand.v
+Parsing Verilog input from `gate_nand.v' to AST representation.
+Generating RTLIL representation for module `\gate_nand'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: gate_nor.v
+Parsing Verilog input from `gate_nor.v' to AST representation.
+Generating RTLIL representation for module `\gate_nor'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: gate_xor.v
+Parsing Verilog input from `gate_xor.v' to AST representation.
+Generating RTLIL representation for module `\gate_xor'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: gate_xnor.v
+Parsing Verilog input from `gate_xnor.v' to AST representation.
+Generating RTLIL representation for module `\gate_xnor'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: logic_gates.v
+Parsing Verilog input from `logic_gates.v' to AST representation.
+Generating RTLIL representation for module `\logic_gates'.
+Successfully finished Verilog frontend.
+
+9. Executing HIERARCHY pass (managing design hierarchy).
+
+9.1. Analyzing design hierarchy..
+Top module:  \logic_gates
+Used module:     \gate_xnor
+Used module:     \gate_xor
+Used module:     \gate_nor
+Used module:     \gate_nand
+Used module:     \gate_not
+Used module:     \gate_or
+Used module:     \gate_and
+
+9.2. Analyzing design hierarchy..
+Top module:  \logic_gates
+Used module:     \gate_xnor
+Used module:     \gate_xor
+Used module:     \gate_nor
+Used module:     \gate_nand
+Used module:     \gate_not
+Used module:     \gate_or
+Used module:     \gate_and
+Removed 0 unused modules.
+Mapping positional arguments of cell logic_gates.g6 (gate_xnor).
+Mapping positional arguments of cell logic_gates.g5 (gate_xor).
+Mapping positional arguments of cell logic_gates.g4 (gate_nor).
+Mapping positional arguments of cell logic_gates.g3 (gate_nand).
+Mapping positional arguments of cell logic_gates.g2 (gate_not).
+Mapping positional arguments of cell logic_gates.g1 (gate_or).
+Mapping positional arguments of cell logic_gates.g0 (gate_and).
+
+10. Executing SYNTH pass.
+
+10.1. Executing HIERARCHY pass (managing design hierarchy).
+
+10.1.1. Analyzing design hierarchy..
+Top module:  \logic_gates
+Used module:     \gate_xnor
+Used module:     \gate_xor
+Used module:     \gate_nor
+Used module:     \gate_nand
+Used module:     \gate_not
+Used module:     \gate_or
+Used module:     \gate_and
+
+10.1.2. Analyzing design hierarchy..
+Top module:  \logic_gates
+Used module:     \gate_xnor
+Used module:     \gate_xor
+Used module:     \gate_nor
+Used module:     \gate_nand
+Used module:     \gate_not
+Used module:     \gate_or
+Used module:     \gate_and
+Removed 0 unused modules.
+
+10.2. Executing PROC pass (convert processes to netlists).
+
+10.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+10.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+10.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+10.2.4. Executing PROC_INIT pass (extract init attributes).
+
+10.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+10.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+10.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+10.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+10.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+10.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+10.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+10.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.4. Executing CHECK pass (checking for obvious problems).
+Checking module logic_gates...
+Checking module gate_xnor...
+Checking module gate_xor...
+Checking module gate_nor...
+Checking module gate_nand...
+Checking module gate_not...
+Checking module gate_or...
+Checking module gate_and...
+Found and reported 0 problems.
+
+10.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~7 debug messages>
+
+10.6. Executing OPT pass (performing simple optimizations).
+
+10.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \logic_gates..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xnor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nand..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_not..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_or..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_and..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+10.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \logic_gates.
+  Optimizing cells in module \gate_xnor.
+  Optimizing cells in module \gate_xor.
+  Optimizing cells in module \gate_nor.
+  Optimizing cells in module \gate_nand.
+  Optimizing cells in module \gate_not.
+  Optimizing cells in module \gate_or.
+  Optimizing cells in module \gate_and.
+Performed a total of 0 changes.
+
+10.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+10.7. Executing FSM pass (extract and optimize FSM).
+
+10.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+10.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+10.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+10.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+10.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+10.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+10.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+10.8. Executing OPT pass (performing simple optimizations).
+
+10.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \logic_gates..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xnor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nand..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_not..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_or..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_and..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+10.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \logic_gates.
+  Optimizing cells in module \gate_xnor.
+  Optimizing cells in module \gate_xor.
+  Optimizing cells in module \gate_nor.
+  Optimizing cells in module \gate_nand.
+  Optimizing cells in module \gate_not.
+  Optimizing cells in module \gate_or.
+  Optimizing cells in module \gate_and.
+Performed a total of 0 changes.
+
+10.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+10.9. Executing WREDUCE pass (reducing word size of cells).
+
+10.10. Executing PEEPOPT pass (run peephole optimizers).
+
+10.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module logic_gates:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module gate_xnor:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module gate_xor:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module gate_nor:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module gate_nand:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module gate_not:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module gate_or:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module gate_and:
+  created 0 $alu and 0 $macc cells.
+
+10.13. Executing SHARE pass (SAT-based resource sharing).
+
+10.14. Executing OPT pass (performing simple optimizations).
+
+10.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \logic_gates..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xnor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nand..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_not..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_or..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_and..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+10.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \logic_gates.
+  Optimizing cells in module \gate_xnor.
+  Optimizing cells in module \gate_xor.
+  Optimizing cells in module \gate_nor.
+  Optimizing cells in module \gate_nand.
+  Optimizing cells in module \gate_not.
+  Optimizing cells in module \gate_or.
+  Optimizing cells in module \gate_and.
+Performed a total of 0 changes.
+
+10.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.14.9. Finished fast OPT passes. (There is nothing left to do.)
+
+10.15. Executing MEMORY pass.
+
+10.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+10.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+10.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+10.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+10.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+10.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+10.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+10.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+10.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.17. Executing OPT pass (performing simple optimizations).
+
+10.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.17.5. Finished fast OPT passes.
+
+10.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+10.19. Executing OPT pass (performing simple optimizations).
+
+10.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \logic_gates..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xnor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_xor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nor..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_nand..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_not..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_or..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \gate_and..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+10.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \logic_gates.
+  Optimizing cells in module \gate_xnor.
+  Optimizing cells in module \gate_xor.
+  Optimizing cells in module \gate_nor.
+  Optimizing cells in module \gate_nand.
+  Optimizing cells in module \gate_not.
+  Optimizing cells in module \gate_or.
+  Optimizing cells in module \gate_and.
+Performed a total of 0 changes.
+
+10.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.19.6. Executing OPT_SHARE pass.
+
+10.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.19.10. Finished fast OPT passes. (There is nothing left to do.)
+
+10.20. Executing TECHMAP pass (map to technology primitives).
+
+10.20.1. Executing Verilog-2005 frontend: C:\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `C:\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+10.20.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $xor.
+No more expansions possible.
+<suppressed ~87 debug messages>
+
+10.21. Executing OPT pass (performing simple optimizations).
+
+10.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 2 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 2 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 2 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+
+10.21.5. Finished fast OPT passes.
+
+10.22. Executing ABC pass (technology mapping using ABC).
+
+10.22.1. Summary of detected clock domains:
+  7 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.2. Extracting gate netlist of module `\logic_gates' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.3. Summary of detected clock domains:
+  2 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.4. Extracting gate netlist of module `\gate_xnor' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.5. Summary of detected clock domains:
+  2 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.5.1. Executed ABC.
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Don't call ABC as there is nothing to map.
+Removing temp directory.
+
+10.22.6. Extracting gate netlist of module `\gate_nor' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.7. Summary of detected clock domains:
+  2 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.8. Extracting gate netlist of module `\gate_nand' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.9. Summary of detected clock domains:
+  1 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.10. Extracting gate netlist of module `\gate_xor' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.11. Summary of detected clock domains:
+  1 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.12. Extracting gate netlist of module `\gate_not' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.13. Summary of detected clock domains:
+  1 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.14. Extracting gate netlist of module `\gate_or' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.15. Summary of detected clock domains:
+  1 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+10.22.16. Extracting gate netlist of module `\gate_and' to `<abc-temp-dir>/input.blif'..
+No matching clock domain found. Not extracting any FF cells.
+
+10.22.16.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+10.22.16.2. Re-integrating ABC results.
+ABC RESULTS:              XNOR cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+10.22.16.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+10.22.16.2. Re-integrating ABC results.
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+10.22.16.1. Executed ABC.
+Extracted 2 gates and 4 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+10.22.16.2. Re-integrating ABC results.
+ABC RESULTS:              NAND cells:        1
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+10.22.16.1. Executed ABC.
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+10.22.16.2. Re-integrating ABC results.
+ABC RESULTS:               XOR cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+10.22.16.1. Executed ABC.
+Extracted 1 gates and 2 wires to a netlist network with 1 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+10.22.16.2. Re-integrating ABC results.
+ABC RESULTS:               NOT cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        1
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+10.22.16.1. Executed ABC.
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+10.22.16.2. Re-integrating ABC results.
+ABC RESULTS:                OR cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+
+10.22.16.1. Executed ABC.
+Extracted 1 gates and 3 wires to a netlist network with 2 inputs and 1 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+10.22.16.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        1
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:        2
+ABC RESULTS:          output signals:        1
+Removing temp directory.
+Removing global temp directory.
+
+10.23. Executing OPT pass (performing simple optimizations).
+
+10.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module logic_gates.
+Optimizing module gate_xnor.
+Optimizing module gate_xor.
+Optimizing module gate_nor.
+Optimizing module gate_nand.
+Optimizing module gate_not.
+Optimizing module gate_or.
+Optimizing module gate_and.
+
+10.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\logic_gates'.
+Computing hashes of 7 cells of `\logic_gates'.
+Finding duplicate cells in `\logic_gates'.
+Finding identical cells in module `\gate_xnor'.
+Computing hashes of 1 cells of `\gate_xnor'.
+Finding duplicate cells in `\gate_xnor'.
+Finding identical cells in module `\gate_xor'.
+Computing hashes of 1 cells of `\gate_xor'.
+Finding duplicate cells in `\gate_xor'.
+Finding identical cells in module `\gate_nor'.
+Computing hashes of 1 cells of `\gate_nor'.
+Finding duplicate cells in `\gate_nor'.
+Finding identical cells in module `\gate_nand'.
+Computing hashes of 1 cells of `\gate_nand'.
+Finding duplicate cells in `\gate_nand'.
+Finding identical cells in module `\gate_not'.
+Computing hashes of 1 cells of `\gate_not'.
+Finding duplicate cells in `\gate_not'.
+Finding identical cells in module `\gate_or'.
+Computing hashes of 1 cells of `\gate_or'.
+Finding duplicate cells in `\gate_or'.
+Finding identical cells in module `\gate_and'.
+Computing hashes of 1 cells of `\gate_and'.
+Finding duplicate cells in `\gate_and'.
+Removed a total of 0 cells.
+
+10.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+10.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \logic_gates..
+Finding unused cells or wires in module \gate_xnor..
+Finding unused cells or wires in module \gate_xor..
+Finding unused cells or wires in module \gate_nor..
+Finding unused cells or wires in module \gate_nand..
+Finding unused cells or wires in module \gate_not..
+Finding unused cells or wires in module \gate_or..
+Finding unused cells or wires in module \gate_and..
+Removed 0 unused cells and 23 unused wires.
+<suppressed ~7 debug messages>
+
+10.23.5. Finished fast OPT passes.
+
+10.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `logic_gates'. Setting top module to logic_gates.
+
+10.24.1. Analyzing design hierarchy..
+Top module:  \logic_gates
+Used module:     \gate_xnor
+Used module:     \gate_xor
+Used module:     \gate_nor
+Used module:     \gate_nand
+Used module:     \gate_not
+Used module:     \gate_or
+Used module:     \gate_and
+
+10.24.2. Analyzing design hierarchy..
+Top module:  \logic_gates
+Used module:     \gate_xnor
+Used module:     \gate_xor
+Used module:     \gate_nor
+Used module:     \gate_nand
+Used module:     \gate_not
+Used module:     \gate_or
+Used module:     \gate_and
+Removed 0 unused modules.
+
+10.25. Printing statistics.
+
+=== logic_gates ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        9 wires
+        9 wire bits
+        9 public wires
+        9 public wire bits
+        9 ports
+        9 port bits
+        7 submodules
+        1   gate_and
+        1   gate_nand
+        1   gate_nor
+        1   gate_not
+        1   gate_or
+        1   gate_xnor
+        1   gate_xor
+
+=== gate_xnor ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_XNOR_
+
+=== gate_xor ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_XOR_
+
+=== gate_nor ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_NOR_
+
+=== gate_nand ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_NAND_
+
+=== gate_not ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+        2 wire bits
+        2 public wires
+        2 public wire bits
+        2 ports
+        2 port bits
+        1 cells
+        1   $_NOT_
+
+=== gate_or ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_OR_
+
+=== gate_and ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_AND_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+        7 logic_gates
+        1 gate_and
+        1 gate_nand
+        1 gate_nor
+        1 gate_not
+        1 gate_or
+        1 gate_xnor
+        1 gate_xor
+
+        +----------Count including submodules.
+        | 
+       29 wires
+       29 wire bits
+       29 public wires
+       29 public wire bits
+       29 ports
+       29 port bits
+        - memories
+        - memory bits
+        - processes
+        7 cells
+        1   $_AND_
+        1   $_NAND_
+        1   $_NOR_
+        1   $_NOT_
+        1   $_OR_
+        1   $_XNOR_
+        1   $_XOR_
+        7 submodules
+        1   gate_and
+        1   gate_nand
+        1   gate_nor
+        1   gate_not
+        1   gate_or
+        1   gate_xnor
+        1   gate_xor
+
+10.26. Executing CHECK pass (checking for obvious problems).
+Checking module logic_gates...
+Checking module gate_xnor...
+Checking module gate_xor...
+Checking module gate_nor...
+Checking module gate_nand...
+Checking module gate_not...
+Checking module gate_or...
+Checking module gate_and...
+Found and reported 0 problems.
+
+11. Executing CHECK pass (checking for obvious problems).
+Checking module logic_gates...
+Checking module gate_xnor...
+Checking module gate_xor...
+Checking module gate_nor...
+Checking module gate_nand...
+Checking module gate_not...
+Checking module gate_or...
+Checking module gate_and...
+Found and reported 0 problems.
+
+12. Printing statistics.
+
+=== logic_gates ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        9 wires
+        9 wire bits
+        9 public wires
+        9 public wire bits
+        9 ports
+        9 port bits
+        7 submodules
+        1   gate_and
+        1   gate_nand
+        1   gate_nor
+        1   gate_not
+        1   gate_or
+        1   gate_xnor
+        1   gate_xor
+
+=== gate_xnor ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_XNOR_
+
+=== gate_xor ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_XOR_
+
+=== gate_nor ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_NOR_
+
+=== gate_nand ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_NAND_
+
+=== gate_not ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+        2 wire bits
+        2 public wires
+        2 public wire bits
+        2 ports
+        2 port bits
+        1 cells
+        1   $_NOT_
+
+=== gate_or ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_OR_
+
+=== gate_and ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   $_AND_
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+        7 logic_gates
+        1 gate_and
+        1 gate_nand
+        1 gate_nor
+        1 gate_not
+        1 gate_or
+        1 gate_xnor
+        1 gate_xor
+
+        +----------Count including submodules.
+        | 
+       29 wires
+       29 wire bits
+       29 public wires
+       29 public wire bits
+       29 ports
+       29 port bits
+        - memories
+        - memory bits
+        - processes
+        7 cells
+        1   $_AND_
+        1   $_NAND_
+        1   $_NOR_
+        1   $_NOT_
+        1   $_OR_
+        1   $_XNOR_
+        1   $_XOR_
+        7 submodules
+        1   gate_and
+        1   gate_nand
+        1   gate_nor
+        1   gate_not
+        1   gate_or
+        1   gate_xnor
+        1   gate_xor
+
+13. Executing JSON backend.
+
+14. Generating Graphviz representation of design.
+Writing dot description to `netlist.dot'.
+Dumping module gate_and to page 1.
+Dumping module gate_nand to page 2.
+Dumping module gate_nor to page 3.
+Dumping module gate_not to page 4.
+Dumping module gate_or to page 5.
+Dumping module gate_xnor to page 6.
+Dumping module gate_xor to page 7.
+Dumping module logic_gates to page 8.

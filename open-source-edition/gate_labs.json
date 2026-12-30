@@ -1,0 +1,161 @@
+[
+  {
+    "id": "1a",
+    "folder": "labs/01a_gate_and",
+    "top": "gate_and",
+    "tb": "tb_gate_and",
+    "rtl": [
+      "gate_and.v"
+    ],
+    "test": "tb_gate_and.v",
+    "gate": "AND",
+    "expr": "a & b",
+    "inputs": 2,
+    "truth": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "concept": "Both inputs must be 1.",
+    "practice": "Use two input combinations to demonstrate why AND is useful for an enable condition.",
+    "checks": 4,
+    "evidence": "01a_gate_and"
+  },
+  {
+    "id": "1b",
+    "folder": "labs/01b_gate_or",
+    "top": "gate_or",
+    "tb": "tb_gate_or",
+    "rtl": [
+      "gate_or.v"
+    ],
+    "test": "tb_gate_or.v",
+    "gate": "OR",
+    "expr": "a | b",
+    "inputs": 2,
+    "truth": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "concept": "At least one input must be 1.",
+    "practice": "Explain how OR differs from AND for inputs 01 and 10.",
+    "checks": 4,
+    "evidence": "01b_gate_or"
+  },
+  {
+    "id": "1c",
+    "folder": "labs/01c_gate_not",
+    "top": "gate_not",
+    "tb": "tb_gate_not",
+    "rtl": [
+      "gate_not.v"
+    ],
+    "test": "tb_gate_not.v",
+    "gate": "NOT",
+    "expr": "~a",
+    "inputs": 1,
+    "truth": [
+      1,
+      0
+    ],
+    "concept": "One input; the output is its complement.",
+    "practice": "Use the waveform to explain why a NOT gate has no second input.",
+    "checks": 2,
+    "evidence": "01c_gate_not"
+  },
+  {
+    "id": "1d",
+    "folder": "labs/01d_gate_nand",
+    "top": "gate_nand",
+    "tb": "tb_gate_nand",
+    "rtl": [
+      "gate_nand.v"
+    ],
+    "test": "tb_gate_nand.v",
+    "gate": "NAND",
+    "expr": "~(a & b)",
+    "inputs": 2,
+    "truth": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "concept": "The complement of AND.",
+    "practice": "Predict and verify which single input combination produces 0.",
+    "checks": 4,
+    "evidence": "01d_gate_nand"
+  },
+  {
+    "id": "1e",
+    "folder": "labs/01e_gate_nor",
+    "top": "gate_nor",
+    "tb": "tb_gate_nor",
+    "rtl": [
+      "gate_nor.v"
+    ],
+    "test": "tb_gate_nor.v",
+    "gate": "NOR",
+    "expr": "~(a | b)",
+    "inputs": 2,
+    "truth": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "concept": "The complement of OR.",
+    "practice": "Predict and verify which single input combination produces 1.",
+    "checks": 4,
+    "evidence": "01e_gate_nor"
+  },
+  {
+    "id": "1f",
+    "folder": "labs/01f_gate_xor",
+    "top": "gate_xor",
+    "tb": "tb_gate_xor",
+    "rtl": [
+      "gate_xor.v"
+    ],
+    "test": "tb_gate_xor.v",
+    "gate": "XOR",
+    "expr": "a ^ b",
+    "inputs": 2,
+    "truth": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "concept": "The output is 1 when the two inputs differ.",
+    "practice": "Compare inputs 11 and 10; explain why XOR can be used for a half-adder sum.",
+    "checks": 4,
+    "evidence": "01f_gate_xor"
+  },
+  {
+    "id": "1g",
+    "folder": "labs/01g_gate_xnor",
+    "top": "gate_xnor",
+    "tb": "tb_gate_xnor",
+    "rtl": [
+      "gate_xnor.v"
+    ],
+    "test": "tb_gate_xnor.v",
+    "gate": "XNOR",
+    "expr": "~(a ^ b)",
+    "inputs": 2,
+    "truth": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "concept": "The output is 1 when the two inputs agree.",
+    "practice": "Use two equal and two unequal input combinations to demonstrate an equality detector.",
+    "checks": 4,
+    "evidence": "01g_gate_xnor"
+  }
+]

@@ -1,0 +1,7 @@
+read_verilog dff_enable.v
+hierarchy -check -top dff_enable
+synth -top dff_enable
+check -assert
+stat
+write_json netlist.json
+show -format dot -prefix netlist

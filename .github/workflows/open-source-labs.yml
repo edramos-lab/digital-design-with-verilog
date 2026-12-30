@@ -1,0 +1,26 @@
+name: Open-source labs
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: open-source-edition
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install Icarus Verilog and Yosys
+        run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - name: Simulate the 16 labs
+        run: python3 scripts/run_labs.py
+      - name: Check that the intentional fault is detected
+        run: python3 scripts/run_labs.py --negative-control
+      - name: Synthesize the 16 designs
+        run: python3 scripts/run_yosys.py

@@ -1,0 +1,7 @@
+read_verilog half_adder.v full_adder.v ripple_adder4.v accumulator4.v
+hierarchy -check -top accumulator4
+synth -top accumulator4
+check -assert
+stat
+write_json netlist.json
+show -format dot -prefix netlist

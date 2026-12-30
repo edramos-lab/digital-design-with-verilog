@@ -1,0 +1,5 @@
+VCD info: dumpfile wave.vcd opened for output.
+FAIL a=1 b=1 got=11 expected=10
+FAIL tb_half_adder errors=1 checks=4
+tb_half_adder.v:30: $finish called at 40000 (1ps)
+

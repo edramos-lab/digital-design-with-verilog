@@ -1,0 +1,9 @@
+gate_and.v
+gate_or.v
+gate_not.v
+gate_nand.v
+gate_nor.v
+gate_xor.v
+gate_xnor.v
+logic_gates.v
+tb_logic_gates.v

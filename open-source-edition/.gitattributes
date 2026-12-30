@@ -1,0 +1,2 @@
+# Keep the recorded evidence byte for byte, so source_sha256.csv stays valid.
+evidence/** -text

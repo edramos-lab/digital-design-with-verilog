@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "folder": "labs/01_logic_gates",
+    "top": "logic_gates",
+    "tb": "tb_logic_gates",
+    "rtl": [
+      "gate_and.v",
+      "gate_or.v",
+      "gate_not.v",
+      "gate_nand.v",
+      "gate_nor.v",
+      "gate_xor.v",
+      "gate_xnor.v",
+      "logic_gates.v"
+    ],
+    "test": "tb_logic_gates.v",
+    "checks": 4
+  },
+  {
+    "id": 2,
+    "folder": "labs/02_half_adder",
+    "top": "half_adder",
+    "tb": "tb_half_adder",
+    "rtl": [
+      "half_adder.v"
+    ],
+    "test": "tb_half_adder.v",
+    "checks": 4
+  },
+  {
+    "id": 3,
+    "folder": "labs/03_full_adder",
+    "top": "full_adder",
+    "tb": "tb_full_adder",
+    "rtl": [
+      "half_adder.v",
+      "full_adder.v"
+    ],
+    "test": "tb_full_adder.v",
+    "checks": 8
+  },
+  {
+    "id": 4,
+    "folder": "labs/04_ripple_adder4",
+    "top": "ripple_adder4",
+    "tb": "tb_ripple_adder4",
+    "rtl": [
+      "half_adder.v",
+      "full_adder.v",
+      "ripple_adder4.v"
+    ],
+    "test": "tb_ripple_adder4.v",
+    "checks": 512
+  },
+  {
+    "id": 5,
+    "folder": "labs/05_dff_enable",
+    "top": "dff_enable",
+    "tb": "tb_dff_enable",
+    "rtl": [
+      "dff_enable.v"
+    ],
+    "test": "tb_dff_enable.v",
+    "checks": 7
+  },
+  {
+    "id": 6,
+    "folder": "labs/06_counter4",
+    "top": "counter4",
+    "tb": "tb_counter4",
+    "rtl": [
+      "counter4.v"
+    ],
+    "test": "tb_counter4.v",
+    "checks": 21
+  },
+  {
+    "id": 7,
+    "folder": "labs/07_decade_counter",
+    "top": "decade_counter",
+    "tb": "tb_decade_counter",
+    "rtl": [
+      "decade_counter.v"
+    ],
+    "test": "tb_decade_counter.v",
+    "checks": 24
+  },
+  {
+    "id": 8,
+    "folder": "labs/08_accumulator4",
+    "top": "accumulator4",
+    "tb": "tb_accumulator4",
+    "rtl": [
+      "half_adder.v",
+      "full_adder.v",
+      "ripple_adder4.v",
+      "accumulator4.v"
+    ],
+    "test": "tb_accumulator4.v",
+    "checks": 777
+  },
+  {
+    "id": 9,
+    "folder": "labs/09_add_sub_n",
+    "top": "add_sub_n",
+    "tb": "tb_add_sub_n",
+    "rtl": [
+      "half_adder.v",
+      "full_adder.v",
+      "add_sub_n.v"
+    ],
+    "test": "tb_add_sub_n.v",
+    "checks": 512
+  }
+]
